@@ -21,5 +21,5 @@ async-trait = "0.1"
 url = "2"
 dirs = "6"
 clap = { version = "4", features = ["derive"] }
-dom_smoothie = "0.17"
+dom_smoothie = "0.18"
 htmd = "0.5"
